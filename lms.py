@@ -176,13 +176,13 @@ def run_cli() -> None:
                 show_books(results)
 
             elif choice == "4":
-                show_books(library.available_books())
+                show_books(library.data)
                 number = int(input("Book number to borrow: "))
                 library.borrow_book(number)
                 print("Book borrowed successfully.")
 
             elif choice == "5":
-                show_books(library.borrowed_books())
+                show_books(library.data)
                 number = int(input("Book number to return: "))
                 returned = library.return_book(number)
                 print(f"Returned: {returned['Book_name']}")
